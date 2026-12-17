@@ -7,7 +7,7 @@
   <title>ZSphere | A New Sphere of Possibility</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -16,17 +16,13 @@
     <div class="container nav">
       <a class="brand" href="index.html" aria-label="ZSphere home">
         <div class="brand-wrap">
-          <div class="brand-line">
-            <span class="brand-z">Z</span><span class="brand-sphere">sph<span>ere</span></span>
-          </div>
+          <div class="brand-line"><span class="brand-z">Z</span><span class="brand-sphere">sph<span>ere</span></span></div>
           <span class="brand-tagline">Enterprises</span>
         </div>
       </a>
-
       <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span><span></span>
       </button>
-
       <ul class="nav-links" id="nav-links">
         <li><a href="index.html" class="active">Home</a></li>
         <li><a href="education.html">Education</a></li>
@@ -39,64 +35,152 @@
 
   <!-- Hero -->
   <section class="hero" id="home">
-    <div class="hero-bg" aria-hidden="true"></div>
-    <div class="hero-grid" aria-hidden="true"></div>
-    <div class="hero-orbit" aria-hidden="true">
-      <div class="ring ring-1"></div>
-      <div class="ring ring-2"></div>
-      <div class="ring ring-3"></div>
-      <div class="arc"></div>
-      <div class="core"></div>
-      <div class="node node-1"></div>
-      <div class="node node-2"></div>
-      <div class="node node-3"></div>
-      <div class="node node-4"></div>
-    </div>
+    <div class="hero-bg-shape shape-a" aria-hidden="true"></div>
+    <div class="hero-bg-shape shape-b" aria-hidden="true"></div>
+    <div class="hero-bg-shape shape-c" aria-hidden="true"></div>
+    <div class="hero-bg-shape shape-d" aria-hidden="true"></div>
 
     <div class="container">
-      <div class="hero-content">
-        <p class="section-label hero-eyebrow">ZSphere Enterprises</p>
-        <h1>
-          <span class="line">A new sphere of</span>
-          <span class="line"><em>ideas, growth &amp; impact.</em></span>
-        </h1>
-        <p class="hero-lead">
-          ZSphere is a growing enterprise shaped around three core verticals &mdash; education, business, and media. We are building with purpose, clarity, and a long-term vision for meaningful work.
-        </p>
-        <div class="hero-actions">
-          <a href="#verticals" class="btn btn-solid">
-            Explore Verticals
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-          <a href="contact.html" class="btn">
-            Get in Touch
-          </a>
+      <div class="hero-inner">
+        <div class="hero-content">
+          <p class="section-label section-label-light hero-eyebrow">ZSphere Enterprises</p>
+          <h1>
+            <span class="line">A new sphere of</span>
+            <span class="line"><em>ideas, growth &amp; impact.</em></span>
+          </h1>
+          <p class="hero-lead">
+            ZSphere is a growing enterprise shaped around three core verticals &mdash; education, business, and media. We are building with purpose, clarity, and a long-term vision for meaningful work.
+          </p>
+          <div class="hero-actions">
+            <a href="#verticals" class="btn btn-primary">
+              Explore Verticals
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+          </div>
+          <div class="hero-trust">
+            <span class="trust-item"><span class="dot" aria-hidden="true"></span>Pune, Maharashtra</span>
+            <span class="trust-item"><span class="dot" aria-hidden="true"></span>Three focused verticals</span>
+          </div>
         </div>
-        <div class="hero-scroll">
-          <span class="scroll-line" aria-hidden="true"></span>
-          <span>Scroll to discover</span>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-panel">
+            <div class="hero-panel-top">
+              <span class="panel-badge"><span class="pulse-dot"></span>Now building</span>
+              <span class="panel-mark">Z.</span>
+            </div>
+            <h3>One name. <em>Many directions.</em></h3>
+            <p>Our three verticals are being developed carefully. Each one will be announced here as it becomes ready.</p>
+            <div class="panel-verticals">
+              <div class="panel-vertical-item">
+                <div class="pv-left">
+                  <span class="pv-icon"><svg viewBox="0 0 24 24"><path d="M2 7.5L12 3l10 4.5-10 4.5L2 7.5z"/><path d="M6 9.8V14c0 1.7 2.7 3 6 3s6-1.3 6-3V9.8"/></svg></span>
+                  <div><span class="pv-name">Education</span><span class="pv-status">Educational support services</span></div>
+                </div>
+                <span class="pv-arrow"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></span>
+              </div>
+              <div class="panel-vertical-item">
+                <div class="pv-left">
+                  <span class="pv-icon"><svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M6 16V9"/><path d="M12 20V4"/><path d="M18 16v-7"/></svg></span>
+                  <div><span class="pv-name">Business</span><span class="pv-status">Management consultancy</span></div>
+                </div>
+                <span class="pv-arrow"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></span>
+              </div>
+              <div class="panel-vertical-item">
+                <div class="pv-left">
+                  <span class="pv-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8 9.5l7 2.5-7 2.5v-5z"/></svg></span>
+                  <div><span class="pv-name">Media</span><span class="pv-status">Advertising &amp; creative work</span></div>
+                </div>
+                <span class="pv-arrow"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></span>
+              </div>
+            </div>
+          </div>
         </div>
+      </div>
+    </div>
+
+    <div class="hero-curve" aria-hidden="true">
+      <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+        <path d="M0,40 C300,110 600,-10 900,50 C1150,100 1300,70 1440,20 L1440,110 L0,110 Z" fill="#ffffff"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Overlapping feature cards -->
+  <section class="feature-cards">
+    <div class="container">
+      <div class="feature-cards-grid">
+        <a class="feature-card" href="education.html">
+          <div class="feature-card-icon amber" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M2 7.5L12 3l10 4.5-10 4.5L2 7.5z"/><path d="M6 9.8V14c0 1.7 2.7 3 6 3s6-1.3 6-3V9.8"/><path d="M22 7.5v5"/></svg>
+          </div>
+          <h3>Education</h3>
+          <p>Learning experiences designed to support growth, skills, and confidence.</p>
+          <div class="feature-card-meta">
+            <span class="feature-card-link">Learn more <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <span class="pill">Coming Soon</span>
+          </div>
+        </a>
+        <a class="feature-card" href="business.html">
+          <div class="feature-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M6 16V9"/><path d="M12 20V4"/><path d="M18 16v-7"/><path d="M8 9h8"/><path d="M9 4h6"/></svg>
+          </div>
+          <h3>Business</h3>
+          <p>Practical consulting and strategic support for growing ideas and enterprises.</p>
+          <div class="feature-card-meta">
+            <span class="feature-card-link">Learn more <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <span class="pill">Coming Soon</span>
+          </div>
+        </a>
+        <a class="feature-card" href="media.html">
+          <div class="feature-card-icon amber" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8 9.5l7 2.5-7 2.5v-5z"/></svg>
+          </div>
+          <h3>Media</h3>
+          <p>Creative storytelling and digital presence built to inform, engage, and inspire.</p>
+          <div class="feature-card-meta">
+            <span class="feature-card-link">Learn more <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <span class="pill">Coming Soon</span>
+          </div>
+        </a>
       </div>
     </div>
   </section>
 
-  <!-- Intro -->
-  <section class="intro" id="about">
+  <!-- About -->
+  <section class="about" id="about">
     <div class="container">
-      <div class="intro-grid">
-        <div class="intro-heading">
-          <p class="section-label">About ZSphere</p>
-          <h2>Built with intention. <br><em>Designed for what&rsquo;s next.</em></h2>
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-shape-card">
+            <div class="deco-circle c1" aria-hidden="true"></div>
+            <div class="deco-circle c2" aria-hidden="true"></div>
+            <div class="deco-circle c3" aria-hidden="true"></div>
+            <span class="big-mark" aria-hidden="true">Z.</span>
+            <p class="quote">Built with intention. <em>Designed for what&rsquo;s next.</em></p>
+            <div class="about-stats">
+              <div class="stat"><span class="stat-num">03</span><span class="stat-label">Focused verticals</span></div>
+              <div class="stat"><span class="stat-num">01</span><span class="stat-label">Clear vision</span></div>
+            </div>
+            <div class="about-float">
+              <strong>Our approach</strong>
+              <p>We are taking the time to build each vertical the right way, with clarity and long-term value in mind.</p>
+            </div>
+          </div>
         </div>
-        <div class="intro-text">
-          <p>
-            ZSphere Enterprises is an emerging venture founded by Sagar Hanumant Waghmare. Rooted in ambition and guided by a thoughtful approach, ZSphere brings together diverse interests under one name &mdash; with a focus on creating value that lasts.
-          </p>
-          <p>
-            From learning and development to business consulting and creative media, we are laying the foundation for work that connects people, ideas, and opportunity.
-          </p>
-          <div class="intro-signature">
-            <div class="sig-mark" aria-hidden="true">Z</div>
+        <div class="about-content">
+          <p class="section-label">About ZSphere</p>
+          <h2 class="section-heading" style="margin-bottom:20px;">A growing venture with <em>a clear direction.</em></h2>
+          <p>ZSphere Enterprises is an emerging venture founded by Sagar Hanumant Waghmare. Rooted in ambition and guided by a thoughtful approach, ZSphere brings together diverse interests under one name &mdash; with a focus on creating value that lasts.</p>
+          <p>From learning and development to business consulting and creative media, we are laying the foundation for work that connects people, ideas, and opportunity.</p>
+          <ul class="about-points">
+            <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></span>Purposeful work built around real needs</li>
+            <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></span>Thoughtful execution with attention to detail</li>
+            <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></span>Relationships built on trust and clarity</li>
+          </ul>
+          <div class="about-signature">
+            <div class="sig-avatar" aria-hidden="true">S</div>
             <div>
               <p class="sig-name">Sagar Hanumant Waghmare</p>
               <p class="sig-title">Founder &amp; CEO, ZSphere Enterprises</p>
@@ -108,28 +192,19 @@
   </section>
 
   <!-- Verticals -->
-  <section class="sectors" id="verticals">
+  <section class="verticals" id="verticals">
     <div class="container">
-      <div class="section-heading">
+      <div class="section-heading centered">
         <p class="section-label">Our Verticals</p>
         <h2>Three directions. <em>One vision.</em></h2>
-        <p>
-          Each vertical reflects a distinct part of the ZSphere vision. We are carefully building each one &mdash; and will be launching them soon.
-        </p>
+        <p>Each vertical reflects a distinct part of the ZSphere vision. We are carefully building each one &mdash; and will be launching them soon.</p>
       </div>
 
-      <div class="sector-grid">
-        <!-- Education -->
-        <a class="sector-card" href="education.html">
+      <div class="verticals-grid">
+        <a class="vertical-card" href="education.html">
           <div class="card-top">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24">
-                <path d="M2 7.5L12 3l10 4.5-10 4.5L2 7.5z"/>
-                <path d="M6 9.8V14c0 1.7 2.7 3 6 3s6-1.3 6-3V9.8"/>
-                <path d="M22 7.5v5"/>
-              </svg>
-            </div>
-            <span class="card-index">01</span>
+            <div class="card-icon amber" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 7.5L12 3l10 4.5-10 4.5L2 7.5z"/><path d="M6 9.8V14c0 1.7 2.7 3 6 3s6-1.3 6-3V9.8"/><path d="M22 7.5v5"/></svg></div>
+            <span class="card-num">01</span>
           </div>
           <span class="card-label">Vertical</span>
           <h3>Education</h3>
@@ -140,28 +215,14 @@
             <li>Guidance &amp; development</li>
           </ul>
           <div class="card-footer">
-            <span class="card-link">
-              Learn more
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </span>
-            <span class="card-badge">Coming Soon</span>
+            <span class="card-link">Explore vertical <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <span class="pill">Soon</span>
           </div>
         </a>
-
-        <!-- Business -->
-        <a class="sector-card" href="business.html">
+        <a class="vertical-card" href="business.html">
           <div class="card-top">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24">
-                <path d="M4 20h16"/>
-                <path d="M6 16V9"/>
-                <path d="M12 20V4"/>
-                <path d="M18 16v-7"/>
-                <path d="M8 9h8"/>
-                <path d="M9 4h6"/>
-              </svg>
-            </div>
-            <span class="card-index">02</span>
+            <div class="card-icon blue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M6 16V9"/><path d="M12 20V4"/><path d="M18 16v-7"/><path d="M8 9h8"/><path d="M9 4h6"/></svg></div>
+            <span class="card-num">02</span>
           </div>
           <span class="card-label">Vertical</span>
           <h3>Business</h3>
@@ -172,25 +233,14 @@
             <li>Business growth guidance</li>
           </ul>
           <div class="card-footer">
-            <span class="card-link">
-              Learn more
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </span>
-            <span class="card-badge">Coming Soon</span>
+            <span class="card-link">Explore vertical <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <span class="pill">Soon</span>
           </div>
         </a>
-
-        <!-- Media -->
-        <a class="sector-card" href="media.html">
+        <a class="vertical-card" href="media.html">
           <div class="card-top">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24">
-                <circle cx="12" cy="12" r="8.5"/>
-                <path d="M8 9.5l7 2.5-7 2.5v-5z"/>
-                <path d="M15 8.5v7"/>
-              </svg>
-            </div>
-            <span class="card-index">03</span>
+            <div class="card-icon amber" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8 9.5l7 2.5-7 2.5v-5z"/><path d="M15 8.5v7"/></svg></div>
+            <span class="card-num">03</span>
           </div>
           <span class="card-label">Vertical</span>
           <h3>Media</h3>
@@ -201,13 +251,51 @@
             <li>Creative communication</li>
           </ul>
           <div class="card-footer">
-            <span class="card-link">
-              Learn more
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </span>
-            <span class="card-badge">Coming Soon</span>
+            <span class="card-link">Explore vertical <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <span class="pill">Soon</span>
           </div>
         </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works / Process -->
+  <section class="process" id="process">
+    <div class="process-shape ps1" aria-hidden="true"></div>
+    <div class="process-shape ps2" aria-hidden="true"></div>
+    <div class="container">
+      <div class="process-layout">
+        <div class="process-intro">
+          <p class="section-label section-label-light">How We Work</p>
+          <h2 style="font-family:var(--font-heading);font-size:clamp(2rem,4.2vw,3rem);font-weight:600;line-height:1.2;margin-bottom:18px;">A clear path from <em style="color:#f3c989;font-style:italic;">idea to impact.</em></h2>
+          <p class="lead">ZSphere is being built step by step. Here is how we are approaching the journey across our three verticals.</p>
+          <div class="process-contact-card">
+            <p>Have a question or an early collaboration idea? We&rsquo;re happy to hear from you while we build.</p>
+            <a href="mailto:sagarwaghmare@zsphere.in">sagarwaghmare@zsphere.in</a>
+          </div>
+        </div>
+        <ol class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></div>
+            <h3>We listen &amp; understand</h3>
+            <p>Every meaningful venture begins with understanding the people, needs, and opportunities it is meant to serve.</p>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M4 7.5l8 4.5 8-4.5"/><path d="M12 12v9"/></svg></div>
+            <h3>We shape with purpose</h3>
+            <p>We design each vertical around clear goals, practical value, and a thoughtful approach to delivery.</p>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/><path d="M5 6v12"/></svg></div>
+            <h3>We build &amp; launch</h3>
+            <p>Each vertical will be introduced when it is ready, with clear communication and attention to quality.</p>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+            <h3>We grow together</h3>
+            <p>The work continues after launch &mdash; learning, improving, and creating lasting value with our community.</p>
+          </li>
+        </ol>
       </div>
     </div>
   </section>
@@ -215,24 +303,29 @@
   <!-- Values -->
   <section class="values">
     <div class="container">
+      <div class="section-heading centered">
+        <p class="section-label">Our Values</p>
+        <h2>What guides <em>ZSphere.</em></h2>
+        <p>Simple principles that shape how we think, build, and work with others.</p>
+      </div>
       <div class="values-grid">
-        <div class="value-item">
-          <span class="value-num">01</span>
+        <div class="value-card">
+          <div class="value-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
           <h3>Purposeful</h3>
           <p>Every step is guided by intent and a clear sense of direction.</p>
         </div>
-        <div class="value-item">
-          <span class="value-num">02</span>
+        <div class="value-card">
+          <div class="value-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h4l2-5 4 10 2-5h4"/></svg></div>
           <h3>Thoughtful</h3>
           <p>We believe good work comes from care, clarity, and attention to detail.</p>
         </div>
-        <div class="value-item">
-          <span class="value-num">03</span>
+        <div class="value-card">
+          <div class="value-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 18l5-5 4 4 7-8"/><path d="M15 9h5v5"/></svg></div>
           <h3>Growth-minded</h3>
           <p>Built to evolve, learn, and create opportunities over time.</p>
         </div>
-        <div class="value-item">
-          <span class="value-num">04</span>
+        <div class="value-card">
+          <div class="value-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
           <h3>Trust-led</h3>
           <p>Honest communication and dependable relationships are at the core.</p>
         </div>
@@ -240,19 +333,96 @@
     </div>
   </section>
 
-  <!-- CTA Band -->
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="faq-layout">
+        <div class="faq-intro">
+          <p class="section-label">FAQs</p>
+          <h2 class="section-heading" style="margin-bottom:20px;">Frequently asked <em>questions.</em></h2>
+          <p class="lead">A few quick answers about ZSphere and our upcoming verticals.</p>
+          <div class="faq-contact-box">
+            <h3>Still have a question?</h3>
+            <p>We&rsquo;re happy to help. Write to us and we&rsquo;ll respond within 1&ndash;2 days.</p>
+            <a href="mailto:sagarwaghmare@zsphere.in">Email us directly</a>
+          </div>
+        </div>
+        <div class="accordion" id="faq-accordion">
+          <div class="accordion-item active">
+            <button class="accordion-trigger" type="button" aria-expanded="true">
+              What is ZSphere?
+              <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">
+                <p>ZSphere Enterprises is a growing venture working across education, business, and media &mdash; built with purpose and a long-term vision.</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              Which verticals are you working on?
+              <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">
+                <p>We are developing three focused verticals: Education, Business, and Media. Each one currently has a Coming Soon page while we build it carefully.</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              Can I contact you before the verticals launch?
+              <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">
+                <p>Yes. You can reach out any time through our <a href="contact.html">Contact page</a> for enquiries, collaborations, or early conversations.</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              How quickly will I hear back?
+              <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">
+                <p>We aim to respond to all genuine enquiries within 1&ndash;2 days.</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              Where is ZSphere based?
+              <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">
+                <p>ZSphere Enterprises is based in Pune, Maharashtra, India.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
   <section class="cta-band">
+    <div class="cta-shape cs1" aria-hidden="true"></div>
+    <div class="cta-shape cs2" aria-hidden="true"></div>
     <div class="container">
       <div class="cta-inner">
         <div>
-          <p class="section-label">Let&rsquo;s Connect</p>
+          <p class="section-label section-label-light">Let&rsquo;s Connect</p>
           <h2>Something meaningful <br><em>is taking shape.</em></h2>
           <p>We&rsquo;re building ZSphere with care. If you&rsquo;d like to connect, collaborate, or learn more, we&rsquo;d be glad to hear from you.</p>
         </div>
         <div class="cta-actions">
-          <a href="contact.html" class="btn btn-solid">
+          <a href="contact.html" class="btn btn-primary">
             Contact Us
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
         </div>
       </div>
@@ -261,40 +431,26 @@
 
   <!-- Footer -->
   <footer class="site-footer">
+    <div class="footer-accent" aria-hidden="true"></div>
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
           <a class="brand" href="index.html" aria-label="ZSphere home">
             <div class="brand-wrap">
-              <div class="brand-line">
-                <span class="brand-z">Z</span><span class="brand-sphere">sph<span>ere</span></span>
-              </div>
+              <div class="brand-line"><span class="brand-z">Z</span><span class="brand-sphere">sph<span>ere</span></span></div>
               <span class="brand-tagline">Enterprises</span>
             </div>
           </a>
-          <p class="footer-about">
-            ZSphere Enterprises is a growing venture working across education, business, and media &mdash; built with purpose and a long-term vision.
-          </p>
+          <p class="footer-about">ZSphere Enterprises is a growing venture working across education, business, and media &mdash; built with purpose and a long-term vision.</p>
         </div>
-
         <div class="footer-col">
           <h4>Company</h4>
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="index.html#about">About</a></li>
-            <li><a href="contact.html">Contact</a></li>
-          </ul>
+          <ul><li><a href="index.html">Home</a></li><li><a href="index.html#about">About</a></li><li><a href="contact.html">Contact</a></li></ul>
         </div>
-
         <div class="footer-col">
           <h4>Verticals</h4>
-          <ul>
-            <li><a href="education.html">Education</a></li>
-            <li><a href="business.html">Business</a></li>
-            <li><a href="media.html">Media</a></li>
-          </ul>
+          <ul><li><a href="education.html">Education</a></li><li><a href="business.html">Business</a></li><li><a href="media.html">Media</a></li></ul>
         </div>
-
         <div class="footer-col">
           <h4>Contact</h4>
           <div class="footer-contact-item">
@@ -307,14 +463,12 @@
           </div>
         </div>
       </div>
-
       <div class="footer-bottom">
         <p class="footer-copy">&copy; <span id="year"></span> ZSphere Enterprises. All rights reserved.</p>
         <p class="footer-note">Pune, Maharashtra</p>
       </div>
     </div>
   </footer>
-
   <script src="js/main.js"></script>
 </body>
 </html>

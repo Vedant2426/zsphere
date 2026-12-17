@@ -239,6 +239,42 @@
     });
   }
 
+
+  // --------------------------------------------------
+  // FAQ accordion
+  // --------------------------------------------------
+  const accordionTriggers = document.querySelectorAll('.accordion-trigger');
+  accordionTriggers.forEach(function (trigger) {
+    trigger.addEventListener('click', function () {
+      const item = trigger.closest('.accordion-item');
+      if (!item) return;
+      const content = item.querySelector('.accordion-content');
+      const isActive = item.classList.contains('active');
+
+      // Close all open items
+      document.querySelectorAll('.accordion-item.active').forEach(function (openItem) {
+        openItem.classList.remove('active');
+        const openTrigger = openItem.querySelector('.accordion-trigger');
+        if (openTrigger) openTrigger.setAttribute('aria-expanded', 'false');
+        const openContent = openItem.querySelector('.accordion-content');
+        if (openContent) openContent.style.maxHeight = '0px';
+      });
+
+      // Open clicked item if it was closed
+      if (!isActive) {
+        item.classList.add('active');
+        trigger.setAttribute('aria-expanded', 'true');
+        if (content) content.style.maxHeight = content.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // Initialize first active accordion item
+  const activeAccordion = document.querySelector('.accordion-item.active .accordion-content');
+  if (activeAccordion) {
+    activeAccordion.style.maxHeight = activeAccordion.scrollHeight + 'px';
+  }
+
   // --------------------------------------------------
   // Footer year
   // --------------------------------------------------
