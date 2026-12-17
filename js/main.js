@@ -34,6 +34,14 @@
   // --------------------------------------------------
   const pageTransition = document.getElementById('page-transition');
   if (pageTransition) {
+    const finishTransition = function () {
+      pageTransition.classList.remove('is-active');
+      pageTransition.classList.add('is-done');
+      window.setTimeout(function () {
+        pageTransition.classList.remove('is-done');
+      }, 400);
+    };
+
     document.querySelectorAll('a[href]').forEach(function (link) {
       link.addEventListener('click', function (e) {
         const href = link.getAttribute('href') || '';
@@ -46,13 +54,14 @@
           pageTransition.classList.add('is-active');
           window.setTimeout(function () {
             window.location.href = href;
-          }, 420);
+          }, 320);
         }
       });
     });
 
+    window.addEventListener('load', finishTransition);
     window.addEventListener('pageshow', function (e) {
-      if (e.persisted) pageTransition.classList.remove('is-active');
+      if (e.persisted) finishTransition();
     });
   }
 
