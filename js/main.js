@@ -28,6 +28,34 @@
     );
   }
 
+
+  // --------------------------------------------------
+  // Page transition between pages
+  // --------------------------------------------------
+  const pageTransition = document.getElementById('page-transition');
+  if (pageTransition) {
+    document.querySelectorAll('a[href]').forEach(function (link) {
+      link.addEventListener('click', function (e) {
+        const href = link.getAttribute('href') || '';
+        if (!href || href.startsWith('#') || href.startsWith('mailto:') || href.startsWith('tel:') || href.startsWith('http') || link.target === '_blank' || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) {
+          return;
+        }
+        const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (href.endsWith('.html') && !reduceMotion) {
+          e.preventDefault();
+          pageTransition.classList.add('is-active');
+          window.setTimeout(function () {
+            window.location.href = href;
+          }, 420);
+        }
+      });
+    });
+
+    window.addEventListener('pageshow', function (e) {
+      if (e.persisted) pageTransition.classList.remove('is-active');
+    });
+  }
+
   // --------------------------------------------------
   // Header scroll state
   // --------------------------------------------------
